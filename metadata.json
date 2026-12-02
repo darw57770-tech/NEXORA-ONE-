@@ -1,0 +1,6 @@
+{
+  "name": "Nexora One",
+  "description": "One Platform. Every Business. Unified commerce, local services, business operations, and Nexora AI ecosystem for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
